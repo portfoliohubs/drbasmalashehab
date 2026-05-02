@@ -1,0 +1,303 @@
+baseURL = "https://portfoliohubs.github.io/drbasmalashehab/"
+languageCode = "en-us"
+title = "Basmala Shehab"
+defaultContentLanguage = "en"
+
+[params]
+  # Hero Section
+  [params.hero]
+    name = "Basmala Shehab"
+    tagline = "Internship Doctor"
+    graduation = "Graduated 2025 - Faculty of Dentistry"
+    profile_image = "https://github.com/user-attachments/assets/1e8dfff3-5b8c-4759-984e-697f1d613783"
+    profile_image_alt = "Profile photo of Basmala Shehab"
+    
+    [params.hero.current_position]
+      role = "Internship Doctor"
+      clinic = "Internship Doctor at Zagazig University Hospital"
+
+  [params.seo]
+    description = "Professional dental portfolio"
+    doctor_name_en = "Basmala Shehab"
+    doctor_name_ar = "بسمله شهاب حسانين حسانين"
+    site_name = "Basmala Shehab"
+    og_image = ""
+    favicon_image = ""
+    twitter_handle = ""
+    keywords = [
+      "dentist",
+      "dental clinic",
+      "cosmetic dentistry",
+      "restorative dentistry",
+      "Basmala Shehab",
+      "zagazig",
+      "DENTIST IN ZAGAZIG",
+      "DENTAL CLINIC IN ZAGAZIG",
+      "DENTAL CLINIC"
+    ]
+    keywords_ar = [
+      "طبيب أسنان",
+      "عيادة أسنان",
+      "تجميل الأسنان",
+      "ترميم الأسنان",
+      "بسمله شهاب حسانين حسانين",
+      "طبيب بالزقازيق",
+      "عيادة بالزقازيق",
+      "دكتور بسمله شهاب",
+      "عيادة بسمله شهاب",
+      "عيادة اسنان الشرقية",
+      "بسمله شهاب اسنان"
+    ]
+
+  [params.integrations]
+    google_search_console_verification = "6VtKNI5qnSYsfjCTBMfnm9PuZjjR7aYh6crmofpS8yw"
+    google_analytics_measurement_id = ""
+
+  [params.ui]
+    [params.ui.nav]
+      profile = "Profile"
+      skills = "Skills"
+      education = "Education"
+      clinical_cases = "Clinical Cases"
+      cases_short = "Cases"
+      blog = "Blog"
+      contact = "Contact"
+
+    [params.ui.skills]
+      title = "Professional Skills"
+      clinical_title = "Clinical Skills"
+      digital_title = "Digital Skills"
+      soft_title = "Soft Skills"
+
+    [params.ui.education]
+      title = "Education & Timeline"
+      graduated_label = "Graduated"
+      career_timeline_title = "Career Timeline"
+      courses_title = "Courses & Certifications"
+
+    [params.ui.cases]
+      title = "Clinical Cases"
+      subtitle = "Clinical Cases Gallery"
+
+    [params.ui.blog]
+      title = "Latest Articles"
+      subtitle = "Insights and Knowledge"
+      empty_text = "No blog posts yet"
+
+    [params.ui.contact]
+      title = "Get In Touch"
+      subtitle = "Let's connect and collaborate"
+      follow_me_title = "Follow Me"
+
+    [params.ui.labels]
+      now_working_as = "Now working as"
+      at = "at"
+      phone = "Phone"
+      whatsapp = "WhatsApp"
+      email = "Email"
+      location = "Location"
+      get_directions = "Get Directions"
+      masters_degree = "Master's Degree"
+      phd_degree = "PhD Degree"
+      rights_reserved = "All rights reserved"
+
+  # Skills Section
+  [params.skills]
+    clinical = [
+      "Endodontics",
+      "Cosmetic Dentistry"
+    ]
+    
+    digital = [
+      "PowerPoint"
+    ]
+    
+    soft = [
+      "Pediatric patients management"
+    ]
+
+  # Education Section
+  [params.education]
+    university = "Zagazig University Faculty of Dentistry"
+    graduation_year = "2025"
+    
+    [params.education.master]
+      obtained = false
+      title = "Master in Oral Medicine"
+      year = "2024"
+    
+    [params.education.phd]
+      obtained = false
+      title = "PhD in Dental Sciences"
+      year = "2028"
+    
+    [[params.education.timeline]]
+      year = "2020"
+      event = "Start faculty of dentistry"
+    
+    [[params.education.timeline]]
+      year = "2025"
+      event = "Graduated from faculty of dentistry"
+    
+    # Certificates (images will be uploaded via GitHub issues)
+    # [[params.education.certificates]]
+    #   title = "Advanced Endodontics Course"
+    #   image = "cert1.jpg"
+  # Clinical Cases Section
+  [[params.clinical_cases]]
+    enabled = true
+    category = "Operative"
+    category_ar = "الحشو العادى والتجميلى"
+    
+    [[params.clinical_cases.cases]]
+      photo = "https://github.com/user-attachments/assets/f9b2678d-a0c9-40c4-951a-2f970662ddde"
+      alt = "Composite restoration for lower second and third molar teeth"
+      description = "Composite restoration for lower second and third molar teeth"
+      alt_ar = "حشو تجميلية للضروس رقم سبعه وتمانيه سفلي"
+      description_ar = "حشو تجميلية للضروس رقم سبعه وتمانيه سفلي"
+
+    [[params.clinical_cases.cases]]
+      photo = "https://github.com/user-attachments/assets/398cdc1f-2ba2-472d-a6ee-321a722df6f1"
+      alt = "Composite restoration for lower first molar"
+      description = "Composite restoration for lower first molar"
+      alt_ar = "حشو تجميلي للضرس السادس سفلي"
+      description_ar = "حشو تجميلي للضرس السادس سفلي"
+
+  [[params.clinical_cases]]
+    enabled = true
+    category = "Endodontics"
+    category_ar = "حشو العصب(علاج الجذور)"
+    
+    [[params.clinical_cases.cases]]
+      photo = "https://github.com/user-attachments/assets/aff67c46-aa04-46b1-94c9-c3772adab91e"
+      alt = "Root canal treatment for upper first molar"
+      description = "Root canal treatment for upper first molar"
+      alt_ar = "علاج جذور الضرس السادس علوي"
+      description_ar = "علاج جذور الضرس السادس علوي"
+
+    [[params.clinical_cases.cases]]
+      photo = "https://github.com/user-attachments/assets/9da5c697-2363-446e-b485-298009ff0694"
+      alt = "Root canal treatment for lower first molar"
+      description = "Root canal treatment for lower first molar"
+      alt_ar = "علاج جذور للضرس السادس سفلي"
+      description_ar = "علاج جذور للضرس السادس سفلي"
+
+  [[params.clinical_cases]]
+    enabled = true
+    category = "Oral Surgery"
+    category_ar = "جراحة الفم والأسنان"
+    
+    [[params.clinical_cases.cases]]
+      photo = "https://github.com/user-attachments/assets/373298e7-db8d-4513-8738-b38643ffb87f"
+      alt = "Extraction for lower third molar"
+      description = "Extraction for lower third molar"
+      alt_ar = "خلع الضرس التامن سفلي"
+      description_ar = "خلع الضرس التامن سفلي"
+      
+  # Contact Section
+  [params.contact]
+    phone = "01281295725"
+    whatsapp = "01281295725"
+    email = "basmalashehab26@gmail.com"
+    instagram = ""
+    facebook = ""
+    linkedin = ""
+    
+    [params.contact.location]
+      enabled = true
+      address = "كلية طب وجراحه الفم والاسنان جامعة الزقازيق"
+      latitude = "30.585070727964393"
+      longitude = "31.487296675825437"
+
+# Arabic Translations
+[params.ar]
+  [params.ar.hero]
+    name = "بسمله شهاب حسانين حسانين"
+    tagline = "طبيب امتياز"
+    graduation = "تخرج 2025 - كلية طب الأسنان"
+    profile_image_alt = "صورة الملف الشخصي لبسمله شهاب حسانين حسانين"
+    
+    [params.ar.hero.current_position]
+      role = "طبيب امتياز"
+      clinic = "طبيب امتياز بمستشفى جامعة الزقازيق"
+  
+[params.ar.skills]
+    clinical = [
+      "حشو عصب",
+      "الحشو التجميلي"
+    ]
+    
+    digital = [
+      "powerpoint"
+    ]
+    
+    soft = [
+      "التواصل مع المرضى سن الاطفال"
+    ]
+    
+  
+  [params.ar.education]
+    university = "جامعة الزقازيق - كلية طب الأسنان"
+    
+    [params.ar.education.master]
+      title = "ماجستير في طب الفم"
+    
+    [params.ar.education.phd]
+      title = "دكتوراه في علوم الأسنان"
+    
+    [[params.ar.education.timeline]]
+      event = "2020 الدخول الى الكليه"
+    
+    [[params.ar.education.timeline]]
+      event = "2025 التخرج من الكليه"  
+
+  [params.ar.contact.location]
+    address = "كلية طب وجراحه الفم والاسنان جامعة الزقازيق"
+
+  [params.ar.ui]
+    [params.ar.ui.nav]
+      profile = "الملف الشخصي"
+      skills = "المهارات"
+      education = "التعليم"
+      clinical_cases = "الحالات السريرية"
+      cases_short = "الحالات"
+      blog = "المدونة"
+      contact = "التواصل"
+
+    [params.ar.ui.skills]
+      title = "المهارات المهنية"
+      clinical_title = "المهارات السريرية"
+      digital_title = "المهارات الرقمية"
+      soft_title = "المهارات الشخصية"
+
+    [params.ar.ui.education]
+      title = "التعليم والخط الزمني"
+      graduated_label = "تخرج"
+      career_timeline_title = "الخط الزمني المهني"
+      courses_title = "الدورات والشهادات"
+
+    [params.ar.ui.cases]
+      title = "الحالات السريرية"
+      subtitle = "معرض الحالات السريرية"
+
+    [params.ar.ui.blog]
+      title = "أحدث المقالات"
+      subtitle = "رؤى ومعرفة"
+      empty_text = "لا توجد مقالات بعد. أضف أول مقال في config.toml"
+
+    [params.ar.ui.contact]
+      title = "تواصل معي"
+      subtitle = "لنتواصل ونتعاون"
+      follow_me_title = "تابعني"
+
+    [params.ar.ui.labels]
+      now_working_as = "أعمل حالياً ك"
+      at = "في"
+      phone = "الهاتف"
+      whatsapp = "واتساب"
+      email = "البريد"
+      location = "الموقع"
+      get_directions = "احصل على الاتجاهات"
+      masters_degree = "درجة الماجستير"
+      phd_degree = "درجة الدكتوراه"
+      rights_reserved = "جميع الحقوق محفوظة"
